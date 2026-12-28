@@ -1,0 +1,9 @@
+[
+  {
+    "startMs": 0,
+    "endMs": 2600,
+    "text": "Replace with your opening hook cue.",
+    "highlightWords": ["opening", "hook"],
+    "tone": "accent"
+  }
+]

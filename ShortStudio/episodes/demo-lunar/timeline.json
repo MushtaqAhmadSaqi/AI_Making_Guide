@@ -1,0 +1,99 @@
+{
+  "fps": 30,
+  "continuous": true,
+  "frames": 600,
+  "distance": 0.5,
+  "diameter": 244,
+  "shots": [
+    {
+      "frame": 0,
+      "name": "Prediction",
+      "direction": "Locked telephoto, cool rim. Keep the coastline and lunar centre fixed. The question establishes the hypothetical. Surf rises."
+    },
+    {
+      "frame": 111,
+      "name": "Apparent width",
+      "direction": "Grow the disk over its original outline. The bracket follows the diameter at fixed field of view. Hold the ratio."
+    },
+    {
+      "frame": 206,
+      "name": "Tidal forcing",
+      "direction": "Match the disk to the equation circle. Reveal inverse cube factors, then ring marks and one soft tap at the result."
+    },
+    {
+      "frame": 382,
+      "name": "Local response",
+      "direction": "Cut on the tide comparison. Trace contrasting coastal sections and depth markers. No predicted water heights."
+    },
+    {
+      "frame": 538,
+      "name": "Return",
+      "direction": "Return to the opening plate under the final clause. Surf tails off."
+    }
+  ],
+  "reveal": 281,
+  "cuts": [
+    [
+      0.12,
+      3.83
+    ],
+    [
+      14.26,
+      17.4
+    ],
+    [
+      21.59,
+      23.33
+    ],
+    [
+      29.21,
+      31.37
+    ],
+    [
+      31.57,
+      35.48
+    ],
+    [
+      35.71,
+      41.05
+    ]
+  ],
+  "phrases": [
+    [
+      0,
+      "What if tonight,"
+    ],
+    [
+      36,
+      "the Moon was only\nhalf as far away?"
+    ],
+    [
+      111,
+      "Roughly twice as wide\nin our night sky."
+    ],
+    [
+      206,
+      "The Moon’s tidal influence"
+    ],
+    [
+      257,
+      "becomes eight times stronger."
+    ],
+    [
+      322,
+      "That doesn’t mean\nevery tide"
+    ],
+    [
+      382,
+      "would be\neight times higher."
+    ],
+    [
+      440,
+      "Local coastlines\nand ocean depths"
+    ],
+    [
+      521,
+      "would determine what\nactually happens."
+    ]
+  ]
+}

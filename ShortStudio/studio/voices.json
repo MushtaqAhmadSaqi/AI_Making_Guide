@@ -1,0 +1,99 @@
+{
+  "version": "3.0",
+  "notes": "Provider-independent voice configuration. Zero secrets stored here; external API providers read env vars only.",
+  "usageRights": "edge-tts uses Microsoft Edge Read Aloud online service; commercial usage rights are unverified. Consider licensed Azure Speech, Google Cloud TTS, or ElevenLabs for monetized production.",
+  "defaultProvider": "edge-tts",
+  "availableProviders": ["edge-tts", "macos-say-offline"],
+  "unavailableProviders": {
+    "elevenlabs": "No ELEVENLABS_API_KEY configured",
+    "heygen": "No HEYGEN_API_KEY configured",
+    "openai-tts": "No OPENAI_API_KEY configured"
+  },
+  "controlsNote": "edge-tts supports rate, pitch, and volume only — it does NOT support SSML emotion style tags.",
+  "normalization": {
+    "perSegmentLufs": -18,
+    "masterLufs": -14,
+    "masterTruePeakDb": -1.5,
+    "sampleRate": 48000
+  },
+  "pronunciation": {
+    "km/s": "kilometers per second",
+    "m/s²": "meters per second squared",
+    "r³": "r cubed",
+    "LROC": "L-rock",
+    "NASA": "NASA",
+    "NOAA": "Noah"
+  },
+  "emotionProsody": {
+    "neutral": { "rate": "+0%", "pitch": "+0Hz", "volume": "+0%" },
+    "curious": { "rate": "-3%", "pitch": "+2Hz", "volume": "+0%" },
+    "serious": { "rate": "-7%", "pitch": "-3Hz", "volume": "+2%" },
+    "urgent": { "rate": "+8%", "pitch": "+2Hz", "volume": "+4%" },
+    "reflective": { "rate": "-9%", "pitch": "-2Hz", "volume": "-2%" },
+    "confused": { "rate": "-4%", "pitch": "+4Hz", "volume": "+0%" },
+    "warm": { "rate": "-5%", "pitch": "+1Hz", "volume": "+0%" }
+  },
+  "roles": {
+    "narrator": {
+      "label": "Voice A — Primary Narrator",
+      "provider": "edge-tts",
+      "voiceId": "en-US-ChristopherNeural",
+      "offlineFallback": "Daniel",
+      "gender": "male",
+      "language": "en-US",
+      "defaultEmotion": "serious",
+      "pan": 0.0,
+      "eqFilter": "highpass=f=75,equalizer=f=180:t=q:w=1.2:g=1.2,equalizer=f=3200:t=q:w=1.0:g=1.0",
+      "purpose": "Warm, calm, authoritative adult male channel narrator for continuity across episodes."
+    },
+    "secondary": {
+      "label": "Voice B — Secondary Narrator / Explainer",
+      "provider": "edge-tts",
+      "voiceId": "en-US-AvaNeural",
+      "offlineFallback": "Samantha",
+      "gender": "female",
+      "language": "en-US",
+      "defaultEmotion": "curious",
+      "pan": -0.1,
+      "eqFilter": "highpass=f=90,equalizer=f=3400:t=q:w=1.2:g=1.2",
+      "purpose": "Clear, natural adult female voice for scientific explanations, counter-questions, and contrast."
+    },
+    "character": {
+      "label": "Voice C — Fictional Character",
+      "provider": "edge-tts",
+      "voiceId": "en-US-BrianNeural",
+      "offlineFallback": "Alex",
+      "regionalOptions": ["en-IN-PrabhatNeural", "en-IN-NeerjaExpressiveNeural", "ur-PK-AsadNeural", "ur-PK-UzmaNeural"],
+      "gender": "male",
+      "language": "en-US",
+      "defaultEmotion": "confused",
+      "pan": 0.16,
+      "eqFilter": "highpass=f=85,equalizer=f=2400:t=q:w=1.4:g=0.8",
+      "purpose": "Approachable fictional human voice for short dialogue moments and personal hooks."
+    },
+    "explainer": {
+      "label": "Voice D — Scientific Explainer",
+      "provider": "edge-tts",
+      "voiceId": "en-GB-OliverNeural",
+      "offlineFallback": "Daniel",
+      "gender": "male",
+      "language": "en-GB",
+      "defaultEmotion": "warm",
+      "pan": -0.12,
+      "eqFilter": "highpass=f=85,equalizer=f=3000:t=q:w=1.1:g=1.0",
+      "purpose": "Crisp British scientific explainer for secondary concepts when two voices help clarify."
+    },
+    "ai": {
+      "label": "Voice E — Fictional AI",
+      "provider": "edge-tts",
+      "voiceId": "en-US-EmmaNeural",
+      "offlineFallback": "Samantha",
+      "gender": "female",
+      "language": "en-US",
+      "defaultEmotion": "neutral",
+      "pan": 0.0,
+      "eqFilter": "highpass=f=120,equalizer=f=2800:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120",
+      "purpose": "Restrained synthetic character for technology episodes (subtle EQ only — no vocoder or pitch shift)."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "short-studio",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.jsx",
+    "studio": "remotion studio src/index.jsx",
+    "analyze": "node scripts/analyze-reference.mjs",
+    "v3:test": "node --test tests/studio/*.test.ts",
+    "v3:typecheck": "tsc -p tsconfig.v3.json --noEmit",
+    "v3:validate": "node scripts/studio/validate-project.mjs",
+    "v3:qa": "node scripts/studio/qa.mjs",
+    "typecheck": "tsc --noEmit",
+    "smoke": "remotion render src/index.jsx StudioCheck out/setup-check.mp4 --is-production=false --scale=0.5 --concurrency=1 --overwrite=false"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "@remotion/cli": "4.0.551",
+    "@remotion/layout-utils": "4.0.551",
+    "@remotion/motion-blur": "4.0.551",
+    "@remotion/three": "4.0.551",
+    "d3": "^7.9.2",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.96.0",
+    "postprocessing": "6.39.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.551",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/three": "0.187.0",
+    "typescript": "^7.1.2"
+  }
+}

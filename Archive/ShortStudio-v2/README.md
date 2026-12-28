@@ -1,0 +1,1 @@
+These 28 legacy skills are kept as references to avoid overlapping with the active set.

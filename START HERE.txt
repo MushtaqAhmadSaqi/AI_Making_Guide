@@ -1,0 +1,50 @@
+SHORTSTUDIO   /   QUICK START
+
+1. Clone or extract the repository to a new folder. Open the repository root in
+   Antigravity or Codex. Choose the folder containing AGENTS.md and setup.mjs.
+   Keep the hidden .agents folder. Nothing needs to go in your home folder.
+
+2. Install Node.js 26 with npm (https://nodejs.org/) and a full FFmpeg build
+   with ffprobe, drawtext and loudnorm (https://ffmpeg.org/download.html).
+   Both must be on PATH. Reopen your terminal after installing.
+   macOS is the tested platform. For Windows use a Linux workspace in WSL
+   with the tools installed there. Some production helpers assume Unix.
+   You can read and use the skills without installing the rendering tools.
+
+3. In the editor terminal, at the outer folder, run
+
+   node setup.mjs
+
+   This downloads locked npm dependencies and, if needed, a Remotion browser.
+   It runs local checks, generates audio effects and renders a silent two-second
+   sample. Internet access is needed for a fresh install. It does not change
+   global settings or enable paid services. Allow several minutes.
+   Look for Ready! and play ShortStudio/out/setup-check.mp4.
+   You should see three moving green dots. A repeat run rechecks the sample.
+   For an interrupted install, use a fresh copy and run setup again.
+
+4. Start a fresh agent chat in that same outer folder. Try this prompt
+
+   Make a 15-second vertical science video explaining why we see lightning
+   before we hear thunder. Use original animation, narration and captions.
+   Render the preview, inspect and fix it, then deliver the verified MP4.
+   Use local resources only. Do not publish or spend money.
+
+   AGENTS.md directs video requests to shortstudio-video. If the agent misses
+   it, say "Read .agents/skills/shortstudio-video/SKILL.md and follow it for
+   this brief." The AI agent directs the production. The setup command only
+   tests the environment. To open Remotion Studio, run these two commands
+
+   cd ShortStudio
+   npm run studio
+
+WHAT'S INCLUDED
+23 active skills, 28 older ShortStudio references and 5 AI-Video-Studio
+references. See SKILL LIST.txt. Leave Archive outside .agents/skills.
+V3 components, templates, quality checks, sample timeline and style guidance
+are included. Prior productions, accounts, private media, external plugins,
+model weights and subscription access are excluded. Use your own authorized
+tools and assets. For narration, use a local macOS voice or your recording.
+Historical notes describe the original machine. Verify tools on your own.
+Keep bundled attribution and licenses. Review https://remotion.dev/license
+before production and check texture sources before publishing.

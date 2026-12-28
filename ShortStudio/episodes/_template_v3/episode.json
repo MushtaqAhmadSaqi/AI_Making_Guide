@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "ExampleEpisodeV3",
+    "title": "Replace With Episode Title",
+    "domain": "astronomy",
+    "fps": 30,
+    "durationFrames": 450
+  },
+  "audioMaster": "episodes/<slug>/audio/master.wav",
+  "captions": [],
+  "scenes": [
+    {
+      "id": "s1-hook",
+      "layout": "FullBleedTitle",
+      "durationFrames": 120,
+      "camera": "slowDolly",
+      "props": {
+        "imageSrc": "studio/textures/earth-day.jpg",
+        "eyebrow": "SCIENTIFIC QUESTION",
+        "headline": "What if *time* paused?",
+        "accentColor": "#C6FC75",
+        "grade": "moonlight"
+      }
+    },
+    {
+      "id": "s2-stat",
+      "layout": "HeroNumber",
+      "durationFrames": 150,
+      "camera": "still",
+      "props": {
+        "from": 0,
+        "value": 299792,
+        "unit": "KM / SEC",
+        "eyebrow": "SPEED OF LIGHT",
+        "context": "Exact vacuum value: 299,792.458 km/s.",
+        "accentColor": "#9CE4FA"
+      }
+    },
+    {
+      "id": "s3-end",
+      "layout": "EndFrame",
+      "durationFrames": 180,
+      "camera": "still",
+      "props": {
+        "question": "Would you press *pause*?",
+        "source": "SOURCES: NIST / NASA",
+        "accentColor": "#C6FC75"
+      }
+    }
+  ]
+}
