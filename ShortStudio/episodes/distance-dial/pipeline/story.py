@@ -1,0 +1,18 @@
+import json
+from pathlib import Path
+s=json.load(open('data/analysis/stats.json'))
+assert (s['days'],s['n'],s['peak']['date'],s['peak']['segments'])==(88,32,'2026-10-20',8)
+shots=[
+(0,4.8,"Can one day","beat 32?","MY TRAVEL LOG","The 32 shortest days combined","Ask which side travels farther","88 fins, tallest orange","Close low orbit over the front edge","Lift the record fin above the ring, then rack back","tick, low impact","Start on the rising fin","Continue the pullback"),
+(4.8,10.8,"458.37 km","","30 SEP – 29 DEC 2026","88 days with recorded travel","Establish total and sample","Full chronological ring","Crane up, rotate through the ring","Count up cumulative distance as the days light up in sequence","ratchet sweep","Match the face","Cut on a fin"),
+(10.8,15.6,"3.09 km","","MEDIAN DAILY DISTANCE","Half the days fell below this.","Establish a typical day","Close view of the middle ranks","Low lateral macro","Slide past fins then highlight the shorter group","soft click","Matched metal edges","Rise to the hub"),
+(15.6,21.6,"52.88 km","","THE 32 SHORTEST DAYS","32 days combined","Add the lowest 32 distances","Pale stack with 32 sections","Frontal three-quarter view easing down","Retract the surrounding fins, raise the blue layers in rank order","layer ticks","Match blue group","Hold the blue tower"),
+(21.6,27.6,"54.84 km","","20 OCT 2026","8 activities in one day","Reveal the longest day","Tangerine stack with 8 sections","Drift toward the orange side","Add the eight activity lengths in time order beside the comparison","eight mechanical stops","Hold the left stack","Cut to the tips"),
+(27.6,31.2,"One day","wins.","20 OCTOBER","52.88 km vs. 54.84 km","Inspect the difference","Two tower tops","Tight parallel inspection","Measure the offset between the two caps","delicate metal tap","Match orange cap","Pull back"),
+(31.2,36,"1.96 km","farther","20 OCTOBER","Than the 32 shortest days combined","Resolve the question","Pair of full towers on the dial","Settle on symmetrical frontal view","Keep both heights visible with equal scale","soft landing, piano tail","Complete pullback","Hold the answer")]
+a=[];md=['# Distance dial · shooting board']
+for i,(start,end,h,ital,label,sub,purpose,obj,cam,act,sound,enter,exit) in enumerate(shots):
+ row=dict(scene=i+1,start=start,end=end,duration=round(end-start,2),frame=round(start*30),exitFrame=round(end*30),purpose=purpose,voice=None,headline=h,italic=ital,label=label,footer=sub,data=[h,sub],subject=obj,objects=obj,environment='Machined dial on blue-black cyclorama',composition='Upper editorial title, instrument centre, lower legend',camera=cam,lens='orthographic',lighting='Cool left strip, warm rim, overhead softbox',materials='Black anodised metal, nickel, pale ceramic and orange enamel',animation=act,secondary='Moving specular bands on bevels',sound=sound,entry=enter,exit=exit,render='Blender meshes, CPU studio shader, full-resolution type',origin='saqi.json activity aggregates, original geometry and score',seed=3201,revision=1)
+ a.append(row);md.append('## %d · %.1f–%.1f s · %s\n\n%s\n\n%s. %s. %s. %s → %s. Sound cue — %s.'%(i+1,start,end,purpose,' / '.join(filter(None,[label,h,ital,sub])),obj,cam,act,enter,exit,sound))
+Path('storyboard/storyboard.json').write_text(json.dumps(dict(fps=30,frames=1080,shots=a),indent=2,ensure_ascii=False))
+Path('storyboard/storyboard.md').write_text('\n\n'.join(md)+'\n\nAll shots use the orthographic dial setup, lighting and materials in ../docs/ART_DIRECTION.md. Timed text carries the story without speech. Frame boundaries and production fields are in the JSON.\n')

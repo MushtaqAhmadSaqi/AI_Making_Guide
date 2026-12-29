@@ -1,0 +1,11 @@
+# One day against 32
+Make a 36-second, 1080 × 1920, 30 fps English short. Test the sum of the shortest recorded days against the single maximum, with no route or identifiable locations on screen. Use the start date in the local offset. Show the sample and comparator before disclosing the winner. Preserve the external raw file. Render for silent reading, with an original instrumental and mechanical cues. No speech.
+
+## Available system
+Intel i5, four cores, 8 GB, Iris Plus 645, 132 GiB free at discovery. FFmpeg and FFprobe 9.1, Node 26.15, Python 3.15 and system 3.9. No Blender app, bpy, NumPy, pandas, Manim, Pillow, CV2 or SciPy in the default interpreter. Use isolated Python 3.11 with bpy, NumPy and Pillow. JSON, datetime and statistics cover this input. say and edge-tts available. Remotion, Three and GSAP are declared but dependencies absent here. Existing setup checks hit missing js-yaml, GSAP and Rapier. No need to rebuild the JS frontend. ShortStudio workflow, font assets, caption code and video QA run separately. Studio skill located in the other local Vedio Making checkout. No local project Blender models or prebuilt WAVs found.
+
+## Execution
+Validate daily aggregates, then storyboard a machined dial with a distance scale. Author its animated meshes and camera with Blender Python. On this integrated GPU use a CPU raster pass over evaluated Blender geometry with analytic studio reflections for stable cost per frame. Keep a native scene for edits. Render scene caches, composite measured typography, inspect mockups and motion, then make a high-quality master and H.264 AAC delivery. Audit seams, phone frames, data, decode, loudness and duration. Keep each export distinct.
+
+## Local test results
+The alternative studio checkout supplied the missing workflow file for reading. This checkout lacks the original root skill collection and the npm tree. The portable app's existing typechecks cannot find tsc, its skill check cannot load js-yaml, its tests cannot import GSAP and Rapier, and its setup validator flags missing skill files. The validator confirmed the 13 font files and five shared texture checks. The project-level Remotion app was left untouched. This episode uses the standalone workflow in the episode README. It runs the studio caption validator and QA scripts without Remotion dependencies.

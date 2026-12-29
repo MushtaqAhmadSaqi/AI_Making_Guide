@@ -1,0 +1,6 @@
+cache/
+__pycache__/
+*.blend1
+audio/*.dat
+audio/.transfer/
+audio/premix.wav

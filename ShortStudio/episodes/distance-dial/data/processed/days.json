@@ -1,0 +1,530 @@
+[
+  {
+    "date": "2026-09-30",
+    "km": 1.1390693969726562,
+    "segments": 2,
+    "rank_ascending": 8
+  },
+  {
+    "date": "2026-10-01",
+    "km": 1.9634425048828126,
+    "segments": 4,
+    "rank_ascending": 20
+  },
+  {
+    "date": "2026-10-02",
+    "km": 2.961133773803711,
+    "segments": 5,
+    "rank_ascending": 42
+  },
+  {
+    "date": "2026-10-03",
+    "km": 3.9776922302246094,
+    "segments": 6,
+    "rank_ascending": 65
+  },
+  {
+    "date": "2026-10-04",
+    "km": 0.6869195404052735,
+    "segments": 2,
+    "rank_ascending": 5
+  },
+  {
+    "date": "2026-10-05",
+    "km": 2.767108184814453,
+    "segments": 4,
+    "rank_ascending": 33
+  },
+  {
+    "date": "2026-10-06",
+    "km": 2.348439453125,
+    "segments": 3,
+    "rank_ascending": 26
+  },
+  {
+    "date": "2026-10-07",
+    "km": 4.459526184082031,
+    "segments": 5,
+    "rank_ascending": 72
+  },
+  {
+    "date": "2026-10-08",
+    "km": 3.069420135498047,
+    "segments": 6,
+    "rank_ascending": 43
+  },
+  {
+    "date": "2026-10-09",
+    "km": 2.4412703247070313,
+    "segments": 3,
+    "rank_ascending": 29
+  },
+  {
+    "date": "2026-10-10",
+    "km": 2.1440630264282228,
+    "segments": 5,
+    "rank_ascending": 23
+  },
+  {
+    "date": "2026-10-11",
+    "km": 0.5166764984130859,
+    "segments": 2,
+    "rank_ascending": 2
+  },
+  {
+    "date": "2026-10-12",
+    "km": 2.8717027130126955,
+    "segments": 6,
+    "rank_ascending": 38
+  },
+  {
+    "date": "2026-10-13",
+    "km": 3.3864494018554687,
+    "segments": 4,
+    "rank_ascending": 56
+  },
+  {
+    "date": "2026-10-14",
+    "km": 3.4201432495117188,
+    "segments": 5,
+    "rank_ascending": 57
+  },
+  {
+    "date": "2026-10-15",
+    "km": 3.07840625,
+    "segments": 2,
+    "rank_ascending": 44
+  },
+  {
+    "date": "2026-10-16",
+    "km": 3.8227291564941406,
+    "segments": 7,
+    "rank_ascending": 62
+  },
+  {
+    "date": "2026-10-17",
+    "km": 2.314650573730469,
+    "segments": 2,
+    "rank_ascending": 25
+  },
+  {
+    "date": "2026-10-18",
+    "km": 16.152521270751954,
+    "segments": 4,
+    "rank_ascending": 81
+  },
+  {
+    "date": "2026-10-19",
+    "km": 2.883826568603516,
+    "segments": 3,
+    "rank_ascending": 39
+  },
+  {
+    "date": "2026-10-20",
+    "km": 54.83645941925049,
+    "segments": 8,
+    "rank_ascending": 88
+  },
+  {
+    "date": "2026-10-21",
+    "km": 7.555674285888672,
+    "segments": 4,
+    "rank_ascending": 79
+  },
+  {
+    "date": "2026-10-22",
+    "km": 4.063161178588867,
+    "segments": 4,
+    "rank_ascending": 67
+  },
+  {
+    "date": "2026-10-23",
+    "km": 2.1098357849121094,
+    "segments": 3,
+    "rank_ascending": 22
+  },
+  {
+    "date": "2026-10-24",
+    "km": 3.6777046127319335,
+    "segments": 6,
+    "rank_ascending": 61
+  },
+  {
+    "date": "2026-10-25",
+    "km": 12.9248173828125,
+    "segments": 3,
+    "rank_ascending": 80
+  },
+  {
+    "date": "2026-10-26",
+    "km": 3.482184265136719,
+    "segments": 6,
+    "rank_ascending": 59
+  },
+  {
+    "date": "2026-10-27",
+    "km": 2.349447509765625,
+    "segments": 3,
+    "rank_ascending": 27
+  },
+  {
+    "date": "2026-10-28",
+    "km": 2.746478698730469,
+    "segments": 3,
+    "rank_ascending": 31
+  },
+  {
+    "date": "2026-10-29",
+    "km": 0.6441602783203125,
+    "segments": 2,
+    "rank_ascending": 4
+  },
+  {
+    "date": "2026-10-30",
+    "km": 3.268721435546875,
+    "segments": 5,
+    "rank_ascending": 54
+  },
+  {
+    "date": "2026-10-31",
+    "km": 2.76746044588089,
+    "segments": 5,
+    "rank_ascending": 34
+  },
+  {
+    "date": "2026-11-01",
+    "km": 0.47736329650878906,
+    "segments": 2,
+    "rank_ascending": 1
+  },
+  {
+    "date": "2026-11-02",
+    "km": 2.68094140625,
+    "segments": 5,
+    "rank_ascending": 30
+  },
+  {
+    "date": "2026-11-03",
+    "km": 2.9428841552734375,
+    "segments": 2,
+    "rank_ascending": 41
+  },
+  {
+    "date": "2026-11-04",
+    "km": 1.3945,
+    "segments": 4,
+    "rank_ascending": 13
+  },
+  {
+    "date": "2026-11-05",
+    "km": 3.32197900390625,
+    "segments": 5,
+    "rank_ascending": 55
+  },
+  {
+    "date": "2026-11-06",
+    "km": 4.405993713378907,
+    "segments": 6,
+    "rank_ascending": 71
+  },
+  {
+    "date": "2026-11-07",
+    "km": 3.139899169921875,
+    "segments": 3,
+    "rank_ascending": 47
+  },
+  {
+    "date": "2026-11-08",
+    "km": 18.15713427734375,
+    "segments": 5,
+    "rank_ascending": 82
+  },
+  {
+    "date": "2026-11-09",
+    "km": 4.16331526184082,
+    "segments": 5,
+    "rank_ascending": 70
+  },
+  {
+    "date": "2026-11-10",
+    "km": 3.422994140625,
+    "segments": 3,
+    "rank_ascending": 58
+  },
+  {
+    "date": "2026-11-11",
+    "km": 3.173694274902344,
+    "segments": 4,
+    "rank_ascending": 48
+  },
+  {
+    "date": "2026-11-12",
+    "km": 1.4580269165039061,
+    "segments": 4,
+    "rank_ascending": 15
+  },
+  {
+    "date": "2026-11-13",
+    "km": 6.520486724853516,
+    "segments": 5,
+    "rank_ascending": 77
+  },
+  {
+    "date": "2026-11-14",
+    "km": 7.420812103271484,
+    "segments": 7,
+    "rank_ascending": 78
+  },
+  {
+    "date": "2026-11-15",
+    "km": 1.3332773132324218,
+    "segments": 4,
+    "rank_ascending": 11
+  },
+  {
+    "date": "2026-11-16",
+    "km": 3.9786600341796876,
+    "segments": 6,
+    "rank_ascending": 66
+  },
+  {
+    "date": "2026-11-17",
+    "km": 3.0919408264160158,
+    "segments": 4,
+    "rank_ascending": 45
+  },
+  {
+    "date": "2026-11-18",
+    "km": 3.222418502807617,
+    "segments": 3,
+    "rank_ascending": 53
+  },
+  {
+    "date": "2026-11-19",
+    "km": 1.516561004638672,
+    "segments": 5,
+    "rank_ascending": 16
+  },
+  {
+    "date": "2026-11-20",
+    "km": 3.2192176818847655,
+    "segments": 6,
+    "rank_ascending": 52
+  },
+  {
+    "date": "2026-11-21",
+    "km": 2.7938960876464844,
+    "segments": 5,
+    "rank_ascending": 35
+  },
+  {
+    "date": "2026-11-22",
+    "km": 0.5823083648681641,
+    "segments": 2,
+    "rank_ascending": 3
+  },
+  {
+    "date": "2026-11-23",
+    "km": 3.667920959472656,
+    "segments": 5,
+    "rank_ascending": 60
+  },
+  {
+    "date": "2026-11-24",
+    "km": 4.07545703125,
+    "segments": 3,
+    "rank_ascending": 68
+  },
+  {
+    "date": "2026-11-25",
+    "km": 3.2014024620056154,
+    "segments": 6,
+    "rank_ascending": 49
+  },
+  {
+    "date": "2026-11-26",
+    "km": 1.7912997436523437,
+    "segments": 6,
+    "rank_ascending": 19
+  },
+  {
+    "date": "2026-11-27",
+    "km": 1.7307825927734375,
+    "segments": 4,
+    "rank_ascending": 17
+  },
+  {
+    "date": "2026-11-28",
+    "km": 2.383493927001953,
+    "segments": 3,
+    "rank_ascending": 28
+  },
+  {
+    "date": "2026-11-29",
+    "km": 18.229332778930665,
+    "segments": 6,
+    "rank_ascending": 83
+  },
+  {
+    "date": "2026-11-30",
+    "km": 2.8074627838134765,
+    "segments": 5,
+    "rank_ascending": 36
+  },
+  {
+    "date": "2026-12-01",
+    "km": 2.284662628173828,
+    "segments": 3,
+    "rank_ascending": 24
+  },
+  {
+    "date": "2026-12-02",
+    "km": 33.14371548461914,
+    "segments": 6,
+    "rank_ascending": 87
+  },
+  {
+    "date": "2026-12-03",
+    "km": 1.2105216979980469,
+    "segments": 4,
+    "rank_ascending": 9
+  },
+  {
+    "date": "2026-12-04",
+    "km": 3.096380168914795,
+    "segments": 5,
+    "rank_ascending": 46
+  },
+  {
+    "date": "2026-12-05",
+    "km": 1.296486312866211,
+    "segments": 4,
+    "rank_ascending": 10
+  },
+  {
+    "date": "2026-12-06",
+    "km": 0.862767578125,
+    "segments": 4,
+    "rank_ascending": 6
+  },
+  {
+    "date": "2026-12-07",
+    "km": 3.218204345703125,
+    "segments": 2,
+    "rank_ascending": 51
+  },
+  {
+    "date": "2026-12-08",
+    "km": 3.8916014099121092,
+    "segments": 4,
+    "rank_ascending": 64
+  },
+  {
+    "date": "2026-12-09",
+    "km": 2.814062698364258,
+    "segments": 3,
+    "rank_ascending": 37
+  },
+  {
+    "date": "2026-12-10",
+    "km": 1.7835279960632324,
+    "segments": 2,
+    "rank_ascending": 18
+  },
+  {
+    "date": "2026-12-11",
+    "km": 20.16676119995117,
+    "segments": 6,
+    "rank_ascending": 84
+  },
+  {
+    "date": "2026-12-12",
+    "km": 23.28939797973633,
+    "segments": 10,
+    "rank_ascending": 85
+  },
+  {
+    "date": "2026-12-13",
+    "km": 1.4577847290039063,
+    "segments": 4,
+    "rank_ascending": 14
+  },
+  {
+    "date": "2026-12-14",
+    "km": 3.823001052856445,
+    "segments": 4,
+    "rank_ascending": 63
+  },
+  {
+    "date": "2026-12-15",
+    "km": 4.486983306884766,
+    "segments": 5,
+    "rank_ascending": 73
+  },
+  {
+    "date": "2026-12-16",
+    "km": 4.084701446533203,
+    "segments": 4,
+    "rank_ascending": 69
+  },
+  {
+    "date": "2026-12-17",
+    "km": 6.493812179565429,
+    "segments": 3,
+    "rank_ascending": 76
+  },
+  {
+    "date": "2026-12-18",
+    "km": 1.3925368509292602,
+    "segments": 2,
+    "rank_ascending": 12
+  },
+  {
+    "date": "2026-12-19",
+    "km": 30.93278126525879,
+    "segments": 6,
+    "rank_ascending": 86
+  },
+  {
+    "date": "2026-12-20",
+    "km": 1.049263671875,
+    "segments": 2,
+    "rank_ascending": 7
+  },
+  {
+    "date": "2026-12-21",
+    "km": 3.2075821533203124,
+    "segments": 4,
+    "rank_ascending": 50
+  },
+  {
+    "date": "2026-12-22",
+    "km": 2.0368734130859374,
+    "segments": 2,
+    "rank_ascending": 21
+  },
+  {
+    "date": "2026-12-23",
+    "km": 4.684830688476563,
+    "segments": 2,
+    "rank_ascending": 74
+  },
+  {
+    "date": "2026-12-24",
+    "km": 4.88350927734375,
+    "segments": 3,
+    "rank_ascending": 75
+  },
+  {
+    "date": "2026-12-26",
+    "km": 2.7538448486328124,
+    "segments": 2,
+    "rank_ascending": 32
+  },
+  {
+    "date": "2026-12-29",
+    "km": 2.887531494140625,
+    "segments": 1,
+    "rank_ascending": 40
+  }
+]

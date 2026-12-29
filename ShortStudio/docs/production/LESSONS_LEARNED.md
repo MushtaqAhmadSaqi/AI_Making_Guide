@@ -26,3 +26,7 @@
 - **Verified technical** • Key fallback speech by the actual provider and voice. A second offline Daniel/Samantha run reused both clips. Changing only a caption break kept the mix untouched.
 - **Verified technical** • Compare lunar surface features when an outline changes the bright rim. The encoded master matched at 2.00×. The force graphic had eight distinct sectors.
 - **Verified technical** • Review both ends of every freeze. The caption-free opening held from 0 to 3.367 s as directed. Use a bounded --intentional-still window only after inspecting it.
+
+## 2026-12-29 · distance-dial
+- The first proof retained the Rec.709 matrix but lost transfer and primaries. FFmpeg setparams plus explicit libx264 colorprim, transfer and colormatrix values preserved all three in the revised preview and final MP4. Check the encoded file with FFprobe.
+- At 30.7 seconds the camera pullback crossed the tower labels in proof-1. Compositing type on a separate RGBA layer and completing the label exit before the pullback kept the measurement clear in the revised sequence.

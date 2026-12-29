@@ -1,0 +1,6 @@
+Independent raw sum 458.36987815237035
+Frame 310 max distance error in km 3.6010742192615908e-06
+Frame 815 max distance error in km 1.373291016903977e-06
+Frame 1079 max distance error in km 1.373291016903977e-06
+Verified ranks, sums, 7 consecutive scenes, fin and stack dimensions.
+Confirmed headline and settled counter values agree with the daily data.

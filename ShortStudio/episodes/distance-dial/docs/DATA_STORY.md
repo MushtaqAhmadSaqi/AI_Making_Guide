@@ -1,0 +1,8 @@
+# When one day beats 32
+The supplied saqi.json contains 1,409 semantic segments, including 362 activities. Add the activity distanceMeters field once per segment and convert to kilometres. Ignore visits, route samples, profile and raw signals. The latter would mix different representations of the same travel. Times all use UTC+5. No activity crosses midnight. No missing distances, exact time-and-distance duplicates or overlapping activity intervals. The fingerprint and underlying values are in data/analysis/stats.json. The source stays in Downloads.
+
+The file spans parts of 30 September to 29 December 2026. Only the 88 local dates with activity enter the comparison. A date with no activity record is unknown. Boundary days may be incomplete. These are recorded distances and are subject to tracking errors. The mode labels are estimates, so omit mode claims.
+
+The sum is 458.369878 km and the mean 5.20875 km. Median 3.08517 km. Eleven dates exceed the upper Tukey fence of 6.79620 km. The largest, 20 October, has eight activities totalling 54.836459 km. The smallest 32 daily totals sum to 52.881278 km. Add the 33rd and the sum reaches 55.648386 km. Thus 32 is the maximum number of other recorded days that this particular day can beat combined. Difference calculated before rounding, 1.955182 km.
+
+Opening options were total mileage, a median-to-peak ratio and a one-against-32 question. Choose the question because the two sides can physically converge and the small gap has a visible consequence. Introduce the whole sample, gather the shortest days, then show the record and measure the gap. No claim of complete travel coverage or typical behaviour beyond this export.

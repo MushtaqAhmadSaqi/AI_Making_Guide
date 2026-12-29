@@ -1,0 +1,12 @@
+{
+  "id": "distance-dial",
+  "title": "Can one day beat 32?",
+  "language": "en",
+  "data": "data/processed/days.json",
+  "scene": "blender/DistanceDial.blend",
+  "storyboard": "storyboard/storyboard.json",
+  "mix": "audio/mix.wav",
+  "narration": false,
+  "output": "../../out/distance-dial",
+  "privacy": "Use the aggregate files. Do not redistribute location histories."
+}

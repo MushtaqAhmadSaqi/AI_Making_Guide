@@ -1,0 +1,226 @@
+{
+  "slug": "distance-dial",
+  "version": 1,
+  "input": "39b0fb969b10d5d91e86548869be6b84829be999068dfaa142dbfc90a7e22863",
+  "parsed": {
+    "scope": "resume",
+    "durations": [
+      "30–60 seconds",
+      "1–3 seconds"
+    ],
+    "constraints": [
+      "- Statistical information.",
+      "- Narration or voice-over files.",
+      "- Duration: Automatically determined from the content, preferably 30–60 seconds.",
+      "- Language: Automatically inferred from supplied content unless specified.",
+      "- Voice-over: Optional, according to the supplied script.",
+      "Do not directly copy any creator's copyrighted assets, branding, or unique compositions.",
+      "The output must not look like a typical automated AI video.",
+      "Do not unnecessarily rebuild functionality that already works.",
+      "Do not assume any external API, paid service or integration is available without verifying it.",
+      "- Object transformations.",
+      "- Scene duration.",
+      "- Information density.",
+      "If the reference URL cannot be accessed, do not fabricate observations. Continue using the available data and professional cinematic principles, and document the limitation.",
+      "Do not immediately animate the raw dataset.",
+      "4. Which information deserves emphasis?",
+      "8. What will make the audience continue watching?",
+      "Never invent statistics, rankings, dates, sources or conclusions.",
+      "Do not use the same visual style for every dataset.",
+      "- Lighting language.",
+      "- Camera language.",
+      "Avoid excessive neon, random gradients, unnecessary glow, generic futuristic HUD elements and visual clutter.",
+      "Every scene must define:",
+      "- Duration.",
+      "- Voice-over text where required.",
+      "Immediately capture attention through a visually compelling question, unexpected statistic, dramatic camera reveal, transformation or comparison.",
+      "Avoid unnecessary logos and long introductions.",
+      "Briefly establish what the audience is looking at and why it matters.",
+      "Do not force every video into the same timing structure.",
+      "Materials must be coherent with the visual identity.",
+      "Avoid flat, unmotivated lighting.",
+      "- Shape transformations.",
+      "Do not introduce expensive simulations solely for decoration.",
+      "Every movement must have a visual purpose.",
+      "Avoid mechanical linear movement unless deliberately justified.",
+      "- Data-driven transformations.",
+      "The audience should never feel that objects are moving randomly.",
+      "Motion must communicate information, establish hierarchy or guide attention.",
+      "Avoid excessive camera spinning, constant zooming, random handheld movement or visually disorienting transitions.",
+      "Camera movement should reveal information rather than distract from it.",
+      "Do not limit the production to ordinary graphs.",
+      "Data must remain the central subject.",
+      "Do not sacrifice accuracy for visual spectacle.",
+      "Maintain readable units, legends, labels and source information.",
+      "Typography must be treated as a major design element.",
+      "- Supporting information.",
+      "Avoid tiny labels, excessive text and distracting animations.",
+      "- Scale transformations.",
+      "- Timeline transformations.",
+      "Whenever possible, use a visual element from the current scene to introduce the next scene.",
+      "Do not rely exclusively on fade-in and fade-out.",
+      "Avoid template-style transitions that feel unrelated to the content.",
+      "When voice-over is requested:",
+      "- Use the selected language.",
+      "- Avoid robotic phrasing.",
+      "- Generate voice-over through an available and authorized TTS system.",
+      "- Synchronize important visual reveals with spoken information.",
+      "Avoid clipping and excessive sound effects.",
+      "Do not assume access to CapCut APIs or other proprietary services without verifying availability.",
+      "Do not render the entire production from scratch every time one scene changes.",
+      "Avoid heavy filters that obscure the data.",
+      "Do not assume successful execution means the video looks good.",
+      "Do not claim to have visually inspected footage if the environment does not provide that capability.",
+      "Do not finish after creating scripts alone.",
+      "Do not inflate scores or treat a self-assessment as proof of professional quality.",
+      "Do not destructively reorganize an established project without a clear reason.",
+      "- Input formats.",
+      "- Render only modified scenes.",
+      "- Avoid unnecessarily dense meshes.",
+      "- Avoid unnecessary dependencies.",
+      "Do not reduce the final output to low-quality slides simply to save resources.",
+      "For social media output, prefer compatible H.264 MP4 encoding with AAC audio unless another format is explicitly required.",
+      "Check duration, resolution, frame rate, audio presence, file integrity and expected number of scenes.",
+      "Never produce:",
+      "- Repetitive cube-only animations.",
+      "Every element must serve the story or improve the visual experience.",
+      "Do not stop after planning.",
+      "Do not merely explain how I could implement the video.",
+      "Never claim that the final video exists unless it has actually been generated and validated."
+    ],
+    "sources": [
+      "https://www.instagram.com/reel/DhhKq4PAe_a/?hvrq=MWNzY3N0dHhwbXZ3Yg=="
+    ],
+    "assets": [
+      "I may provide any combination of:"
+    ],
+    "shots": [],
+    "covers": [
+      "6. PHASE 2 — DATA ANALYSIS AND STORY DISCOVERY",
+      "Build toward the most surprising comparison, trend or important discovery.",
+      "├── thumbnail.png",
+      "- Error recovery.",
+      "9. High-quality thumbnail."
+    ],
+    "directions": [
+      "[ATTACHED DATA OR CONTENT]"
+    ],
+    "dialogue": []
+  },
+  "matches": [],
+  "tools": {
+    "node": true,
+    "ffmpeg": true,
+    "ffprobe": true,
+    "say": true,
+    "edge-tts": true
+  },
+  "assumptions": [],
+  "done": {
+    "research": {
+      "files": {
+        "episodes/distance-dial/docs/DATA_STORY.md": "f084f868fe8788dc8822bb767cd112f76a07c72526e0e49faa4b89857011c816",
+        "episodes/distance-dial/data/analysis/stats.json": "40d55d6afa324b443eb22f0a5c01036b75ade05b0eb1caf3ed19059df797ca7f",
+        "episodes/distance-dial/data/processed/days.json": "3aa7be03941d2bb9fa36515fac68a8f8499e6429680f7dd9d6fc0653f745dbde",
+        "episodes/distance-dial/docs/REFERENCE_ANALYSIS.md": "1d5399a3bf5ad8d7735c24588998c5e3d5fcbf2d2abbca8f914cede3bfb24535",
+        "episodes/distance-dial/pipeline/prepare.py": "39eb9ecaf09aec2f908ad9c90a8d0640e977b1929890ff97f3c669e43913a058",
+        "episodes/distance-dial/brief.txt": "39b0fb969b10d5d91e86548869be6b84829be999068dfaa142dbfc90a7e22863"
+      },
+      "inputs": {}
+    },
+    "script": {
+      "files": {
+        "episodes/distance-dial/storyboard/storyboard.json": "5a653bb5dc2833da3e9c2e5ea7106d9dfa6bcfec40ac7cf0d4c98158a7f26c48",
+        "episodes/distance-dial/storyboard/storyboard.md": "5013141ad7d730f36243a4ad996cda099cb6a8bb8841b979ba461335f0e07ebc"
+      },
+      "inputs": {
+        "research": "40c8ecf592be8a99d7a9d2d866e8fa06478ab16e787a7e7e3be653d536cbf87d"
+      }
+    },
+    "voice": {
+      "files": {
+        "episodes/distance-dial/config/project.json": "b455684059964543e985e5bad2974598391fad6bfad94b8abeb4906ff92134cc",
+        "episodes/distance-dial/audio/music-36s-02d85b152cb0.wav": "97ee2c1ada58ada0eab45e0ee81c9aec91875762837b0848e3d2652400a70ae0"
+      },
+      "inputs": {
+        "script": "6bf81eaa10443bdad19a06b38efa174fb18e01d06bf8243162457412ffe848da"
+      }
+    },
+    "assets": {
+      "files": {
+        "episodes/distance-dial/blender/DistanceDial.blend": "992890dc119b66d1afd96dcddceb32a0f3b0045515b03760de38bf2a2c325339",
+        "episodes/distance-dial/docs/CREDITS.md": "a4e811df0653499c2b8b92cf1041d357c24264b76133a899e197383575d974d9",
+        "episodes/distance-dial/audio/mechanism.wav": "7b73c3c9e259402f5e5933626ccab50a003c04722d92fad5384061efd2ef8185",
+        "public/fonts/DMSans-Variable.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+        "public/fonts/InstrumentSerif-Italic.ttf": "08939b8bdf534afec24ae0ef5e03f948940cd9a8fe08e7fecbad040e62327385",
+        "public/fonts/JetBrainsMono-Variable.ttf": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+      },
+      "inputs": {
+        "research": "40c8ecf592be8a99d7a9d2d866e8fa06478ab16e787a7e7e3be653d536cbf87d"
+      }
+    },
+    "edit": {
+      "files": {
+        "episodes/distance-dial/pipeline/audio_check.py": "83ea3cbbb64f47964bf8c7fc9cd2d133bf10fa04ac7d1a24beb93bf35fd4ade0",
+        "episodes/distance-dial/pipeline/audit_timeline.py": "aa4338661b6b98f573fe1425df758e7234ca0c453f57ab93a65d17cc3fa67574",
+        "episodes/distance-dial/pipeline/build.py": "5bfd6496e0ff54dfc1c39e1ec14044e205e16479af1c4cd25160bb85d26a404f",
+        "episodes/distance-dial/pipeline/check_delivery.py": "4a2672aa162a6b69b410298fe010031f7c2e98fe1844dd6603d4b19c11b222d4",
+        "episodes/distance-dial/pipeline/covers.py": "155a7fcdc509c65e3d9c1ed4cd303120cc2a557108f0f0b823cdf4c62e398edf",
+        "episodes/distance-dial/pipeline/export.py": "61d4248ebfb6400eec2792ee8bfa275f12580bffecff66668ec8e48b71143010",
+        "episodes/distance-dial/pipeline/geometry.py": "43cc7a152247d9eb68ceab958eba61ee1dc2a0ed13e2dad001cd5ce10bae0ecc",
+        "episodes/distance-dial/pipeline/layout.py": "c3424671d13fea61043bb240078cf7de2b91f28d15a177d9d8f39e0ee113dc20",
+        "episodes/distance-dial/pipeline/motion.py": "53eba7f7c7306c3c045976c308340d9a1215ad7652652e0c705988a1bedbd90b",
+        "episodes/distance-dial/pipeline/package.py": "c07b14a6ce1eaeb8421a945029969956e1408fd2a52197b402693e41b281967d",
+        "episodes/distance-dial/pipeline/prepare.py": "39eb9ecaf09aec2f908ad9c90a8d0640e977b1929890ff97f3c669e43913a058",
+        "episodes/distance-dial/pipeline/proof.py": "4cbd4302c994ad6a1b7b4c8669f4f2c87251f1bc5ab0d3a42b5485d99c96403c",
+        "episodes/distance-dial/pipeline/render.py": "4bd30200793ec1312b19c66fbdd825c3ab382f9e3a0859c0c86caeb4628dca99",
+        "episodes/distance-dial/pipeline/sound.py": "1fb445d99a695f0d18ca525c8670b84ef24357131e85ea76d31f36582f2814d7",
+        "episodes/distance-dial/pipeline/story.py": "0e7e167069411adfcdb82c7b430ebc276451fcd5074cb43789911279370a4a8b",
+        "episodes/distance-dial/pipeline/titles.py": "f12b03b2eba1c12ca620adf15f8e11f8aeb511710bbc2ce73995d658d059d24c",
+        "episodes/distance-dial/pipeline/verify.py": "4841484e75adfb2dd8bd4660f76d23d73c13d455ee16be66c73a0d22599527ba",
+        "episodes/distance-dial/pipeline/studio.cpp": "16531b71f81a60ba132bf70ef98397f0c2543b078bbdc824634184a6b4d54853",
+        "episodes/distance-dial/pipeline/captions.mjs": "4d77d7a8bf18eed3031e3d12af474e7cb3a3ede62e44ff7929bc9d08941a9ff2",
+        "episodes/distance-dial/audio/mix.wav": "5217e50d1ad78266e569a5184f8389805b960109d3fa51f200ac8a26465d9531",
+        "episodes/distance-dial/captions.json": "bab80107289c731cd4ae6454e7aadd5054e1b87fe8319a90d92513b9a04776d5",
+        "out/distance-dial/captions.srt": "4e5b7c2e18455f5e1fd4590345a6458fe8faeabbbe708df358e7d94a41b889aa"
+      },
+      "inputs": {
+        "voice": "5677be92e70fbfc65af06115e9f1a9a9728b6b907e80417963f63973cd226177",
+        "assets": "140c895a344bb4d995d83c10916546b96e3b7f6c5da24a28ff0d88a419e30f59"
+      }
+    },
+    "preview": {
+      "files": {
+        "out/distance-dial/review/preview.mp4": "8bcdd2baf8a8942b066d3c1f5b08516cabb1a6c927f21229b0d5cace7a675f44",
+        "out/distance-dial/review/qa-report.json": "fc14dbf733fc4dc39e39121b3f6f2f3c75aebfcb4e88045f48f075f5f94eb45b"
+      },
+      "inputs": {
+        "edit": "264b1f0c6968e2072fd45fb9f177944ad25cf4f1d3ee5d01198ceaab3d1ed077"
+      }
+    },
+    "review": {
+      "files": {
+        "episodes/distance-dial/docs/REVIEW.md": "dff8cb8d241ec2288516eff6660dd0ad2714a904174ef8ded6563270c204e977",
+        "out/distance-dial/review/contact-sheet.jpg": "1d43a2a1998742265c605777d9dc87d8e9266e9772197f2b4d1509f246963740",
+        "out/distance-dial/review/transition-sheet.jpg": "388e3972699e57dea4bddf3f3cd1c0e6b9e8489f60d95e9ce73a9d48ef68ac26"
+      },
+      "inputs": {
+        "preview": "1b04173b29942bdc49bee27e985ec8de75cf09625c2acf63205cb8f7b11ca717"
+      }
+    },
+    "final": {
+      "files": {
+        "out/distance-dial/delivery/final.mp4": "397abc277186ee5589860212867354fe93f931fa1f8119d87aa310eb3f0cd64c",
+        "out/distance-dial/delivery/qa-report.json": "28f3859460e82e0758c321f8714f8801f697f9cc23e7af3c945cf90bb1ee6da3",
+        "out/distance-dial/delivery/quality-report.md": "bc6a1616d04c01b2d3586a753ab36578588bc220c777cb6a25530dc7f0ebeece",
+        "out/distance-dial/delivery/master-check.json": "70dd2f9a1aa0d19adc25e762861244bc57362e0c73aeb0b0985c8937bbb70e3d",
+        "out/distance-dial/covers-v1/thumbnail.png": "9badcd26bcf27c52a280dc6ade8866d37069abf73c2d4ae546e6ae0894977bf3"
+      },
+      "inputs": {
+        "review": "b19950f1de89f03fbff2a319fc789e379e47a346eeb31ec94dd3c2281fc1e50b"
+      }
+    }
+  },
+  "next": "verified",
+  "blocker": null
+}

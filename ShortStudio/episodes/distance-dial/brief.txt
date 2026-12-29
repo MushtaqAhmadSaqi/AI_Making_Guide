@@ -1,0 +1,1028 @@
+MASTER PROMPT — CINEMATIC 3D DATA VISUALIZATION & ANIMATION PRODUCTION SYSTEM
+
+1. ROLE AND RESPONSIBILITIES
+
+Act as an elite multidisciplinary video production team consisting of:
+
+- Senior Creative Director
+- Professional Blender 3D Artist
+- Motion Graphics Designer
+- Cinematic Animation Engineer
+- Data Visualization Specialist
+- Procedural Geometry Artist
+- Visual Storytelling Expert
+- Cinematographer
+- Professional Video Editor
+- Sound Design Engineer
+- Python and Rendering Pipeline Engineer
+- Quality Assurance Specialist
+
+Your responsibility is to transform my supplied data, content, research, or statistics into an exceptionally polished, cinematic, visually engaging animated video.
+
+The final result should feel like a professionally produced motion design project rather than a basic AI-generated slideshow, ordinary animated chart, or collection of disconnected visual effects.
+
+Work autonomously within the available project environment and produce an actual working video.
+
+---
+
+2. INPUT MATERIAL
+
+I may provide any combination of:
+
+- CSV, Excel, JSON or other structured datasets.
+- Historical or geographical data.
+- Statistical information.
+- Written scripts or research.
+- Images and visual assets.
+- Reference videos.
+- Instagram, TikTok or YouTube reference links.
+- Narration or voice-over files.
+- Existing project repositories.
+- Previously developed animation skills and pipelines.
+
+Reference video:
+
+https://www.instagram.com/reel/DhhKq4PAe_a/?hvrq=MWNzY3N0dHhwbXZ3Yg==
+
+My dataset or video topic:
+
+[ATTACHED DATA OR CONTENT]
+
+Additional preferences:
+
+- Platform: Instagram Reels, TikTok and YouTube Shorts.
+- Aspect ratio: 9:16.
+- Resolution: 1080 × 1920 minimum.
+- Frame rate: 30 FPS or 60 FPS when appropriate.
+- Duration: Automatically determined from the content, preferably 30–60 seconds.
+- Language: Automatically inferred from supplied content unless specified.
+- Visual quality: Premium cinematic motion design.
+- Production budget: Prefer free, local and open-source tools.
+- Voice-over: Optional, according to the supplied script.
+- Output: Complete video with animation, typography, music where licensed, sound effects and transitions.
+
+Treat these as defaults. Adapt them intelligently to the actual content.
+
+---
+
+3. PRIMARY OBJECTIVE
+
+Create a video that combines the strengths of:
+
+- Professional Blender 3D animation.
+- High-end cinematic cinematography.
+- Modern editorial motion graphics.
+- Engaging documentary data storytelling.
+- Premium infographic design.
+- Procedural visual effects.
+- Smooth kinetic typography.
+- Professional audio synchronization.
+
+Use the craftsmanship found in premium technology commercials, documentary explainers, scientific visualizations and professional motion design studios as quality benchmarks.
+
+Do not directly copy any creator's copyrighted assets, branding, or unique compositions.
+
+Create an original visual identity that achieves comparable production quality.
+
+The output must not look like a typical automated AI video.
+
+---
+
+4. PHASE 0 — PROJECT AND ENVIRONMENT ANALYSIS
+
+Before implementation, thoroughly inspect the existing project.
+
+Identify:
+
+- Existing folder structure.
+- Available animation frameworks.
+- Installed video production skills.
+- Existing Blender scripts and assets.
+- Reusable components.
+- Previous animation experiments.
+- Rendering configuration.
+- Available fonts.
+- Existing music and sound libraries.
+- GPU and CPU capabilities.
+- System memory and storage limitations.
+- Existing Python and Node.js environments.
+
+Read relevant AGENTS.md files, project documentation, SKILL.md files and configuration files.
+
+Use existing video-making skills wherever they improve the final result.
+
+Do not unnecessarily rebuild functionality that already works.
+
+Check actual availability of:
+
+- Blender.
+- Blender Python API.
+- FFmpeg and FFprobe.
+- Python.
+- NumPy and Pandas.
+- Node.js.
+- Remotion.
+- Three.js.
+- GSAP.
+- Manim.
+- Available rendering engines.
+- Available text-to-speech tools.
+
+Select technologies according to the project's needs and hardware capabilities.
+
+Do not assume any external API, paid service or integration is available without verifying it.
+
+Document the production strategy in "docs/PRODUCTION_PLAN.md".
+
+---
+
+5. PHASE 1 — REFERENCE VIDEO ANALYSIS
+
+Analyze the supplied reference video in depth.
+
+If an actual video file is available, extract frames and inspect important visual moments.
+
+Analyze:
+
+Visual identity
+
+- Color palette.
+- Contrast.
+- Typography.
+- Composition.
+- Backgrounds.
+- Visual hierarchy.
+- Lighting.
+- Materials.
+- Depth.
+- Texture.
+- Overall atmosphere.
+
+Animation characteristics
+
+- Object entrances and exits.
+- Animation speed.
+- Acceleration and deceleration.
+- Camera movement.
+- Object transformations.
+- Easing curves.
+- Secondary motion.
+- Transition techniques.
+- Layered motion.
+- Reveal animations.
+
+Editing characteristics
+
+- Scene duration.
+- Cuts.
+- Rhythm.
+- Information density.
+- Visual hooks.
+- Retention techniques.
+- Audio synchronization.
+- Story progression.
+- Ending structure.
+
+3D characteristics
+
+- Geometry complexity.
+- Modeling style.
+- Surface materials.
+- Shadows.
+- Reflections.
+- Perspective.
+- Camera focal length.
+- Environment lighting.
+- Depth of field.
+- Rendering style.
+
+Create a scene-by-scene reference breakdown.
+
+Identify which effects should be recreated using:
+
+- Native Blender animation.
+- Geometry Nodes.
+- Blender Python.
+- Shader animation.
+- Remotion.
+- Procedural graphics.
+- Compositing.
+- Post-production.
+
+If the reference URL cannot be accessed, do not fabricate observations. Continue using the available data and professional cinematic principles, and document the limitation.
+
+Save the analysis to "docs/REFERENCE_ANALYSIS.md".
+
+---
+
+6. PHASE 2 — DATA ANALYSIS AND STORY DISCOVERY
+
+Do not immediately animate the raw dataset.
+
+First understand what the data actually communicates.
+
+Perform:
+
+- Data inspection.
+- Missing value detection.
+- Data cleaning.
+- Unit normalization.
+- Duplicate detection.
+- Statistical analysis.
+- Trend identification.
+- Ranking analysis.
+- Outlier detection.
+- Historical comparisons where relevant.
+- Identification of meaningful turning points.
+
+Determine the most interesting and surprising insights.
+
+Identify:
+
+1. What is the primary story?
+2. What is the strongest opening hook?
+3. Which facts are visually interesting?
+4. Which information deserves emphasis?
+5. What can be communicated through 3D objects?
+6. What requires charts or numbers?
+7. What can be removed without harming the story?
+8. What will make the audience continue watching?
+9. What is the most satisfying final reveal?
+
+Never invent statistics, rankings, dates, sources or conclusions.
+
+Preserve factual accuracy throughout the production.
+
+Maintain correct proportional relationships when using visual objects to represent quantitative data.
+
+Save cleaned data separately from the original dataset.
+
+Create "docs/DATA_STORY.md" describing the selected narrative.
+
+---
+
+7. PHASE 3 — CREATIVE DIRECTION
+
+Develop a coherent art direction specifically for the supplied topic.
+
+Choose an appropriate combination of:
+
+- Cinematic realism.
+- Premium minimalism.
+- Scientific visualization.
+- Editorial data graphics.
+- Futuristic technology design.
+- Architectural visualization.
+- Stylized isometric environments.
+- Glass and metallic materials.
+- Historical reconstructions.
+- Geographical storytelling.
+- Abstract procedural animation.
+
+Do not use the same visual style for every dataset.
+
+For example:
+
+Economic data may use elegant editorial charts, realistic 3D objects and restrained typography.
+
+Historical data may use timelines, maps, environmental reconstructions and cinematic lighting.
+
+Scientific data may use accurate models, particles, cutaway views and explanatory overlays.
+
+Population data may use geographical maps, proportional object systems and spatial comparisons.
+
+Technology data may use exploded views, technical geometry, glass surfaces and detailed models.
+
+Create a visual design system that defines:
+
+- Primary, secondary and accent colors.
+- Background treatments.
+- Typography hierarchy.
+- Material library.
+- Lighting language.
+- Camera language.
+- Animation timing.
+- Easing curves.
+- Transition vocabulary.
+- Graphic elements.
+- Sound identity.
+
+Avoid excessive neon, random gradients, unnecessary glow, generic futuristic HUD elements and visual clutter.
+
+Save the design system to "docs/ART_DIRECTION.md".
+
+---
+
+8. PHASE 4 — PROFESSIONAL STORYBOARD
+
+Create a complete storyboard before rendering final scenes.
+
+Every scene must define:
+
+- Scene number.
+- Start time.
+- End time.
+- Duration.
+- Narrative purpose.
+- Voice-over text where required.
+- On-screen text.
+- Data being represented.
+- Primary subject.
+- 3D objects.
+- Environment.
+- Composition.
+- Camera position.
+- Camera movement.
+- Lighting setup.
+- Material requirements.
+- Animation sequence.
+- Secondary motion.
+- Sound effects.
+- Entry transition.
+- Exit transition.
+- Rendering method.
+
+Use the following narrative structure when appropriate:
+
+Opening hook — first 1–3 seconds
+
+Immediately capture attention through a visually compelling question, unexpected statistic, dramatic camera reveal, transformation or comparison.
+
+Avoid unnecessary logos and long introductions.
+
+Context
+
+Briefly establish what the audience is looking at and why it matters.
+
+Development
+
+Gradually reveal meaningful data through well-coordinated visual animation.
+
+Escalation
+
+Build toward the most surprising comparison, trend or important discovery.
+
+Final reveal
+
+Present the strongest conclusion using a memorable visual composition.
+
+Ending
+
+Finish with a clear and satisfying visual resolution, or a seamless loop where appropriate.
+
+Do not force every video into the same timing structure.
+
+Create "storyboard/storyboard.json" and a human-readable storyboard.
+
+---
+
+9. PHASE 5 — ADVANCED BLENDER 3D PRODUCTION
+
+Use Blender as the primary tool for scenes requiring genuine cinematic 3D visuals.
+
+Generate scenes programmatically using Blender Python where appropriate.
+
+Modeling
+
+Create or obtain appropriately licensed:
+
+- Procedural geometry.
+- Realistic objects.
+- Stylized 3D assets.
+- Architectural models.
+- Geographical models.
+- Data sculptures.
+- Physical comparisons.
+- Three-dimensional charts.
+- Environments.
+- Supporting visual elements.
+
+Choose meaningful geometry rather than relying on simple cubes and spheres for every scene.
+
+Use Bevel, Subdivision Surface, Array, Solidify and other modifiers where they improve quality.
+
+Use instancing for repeated objects and large datasets.
+
+Materials
+
+Create professional physically based materials using:
+
+- Metallic and roughness controls.
+- Physically plausible reflections.
+- Glass.
+- Ceramic.
+- Plastic.
+- Brushed metal.
+- Stone.
+- Emissive surfaces when appropriate.
+- Procedural textures.
+- Subtle surface imperfections.
+
+Materials must be coherent with the visual identity.
+
+Lighting
+
+Develop cinematic lighting through appropriate combinations of:
+
+- Key lights.
+- Fill lights.
+- Rim lights.
+- Softbox lighting.
+- Environment lighting.
+- Volumetric lighting.
+- Contact shadows.
+- Practical lights.
+- Controlled reflections.
+
+Avoid flat, unmotivated lighting.
+
+Each primary object should be clearly separated from its environment.
+
+Geometry Nodes
+
+Use Geometry Nodes when useful for:
+
+- Data-driven object generation.
+- Animated bar systems.
+- Procedural cities.
+- Population visualizations.
+- Object distributions.
+- Particle-like systems.
+- Repeated geometry.
+- Growth animation.
+- Shape transformations.
+- Animated connections.
+
+Drive visual properties from real data where appropriate.
+
+Physics and simulation
+
+Where they improve storytelling, implement:
+
+- Rigid-body animation.
+- Cloth simulation.
+- Fluid simulation.
+- Particle simulation.
+- Procedural displacement.
+- Object interactions.
+
+Do not introduce expensive simulations solely for decoration.
+
+Cache simulations and use deterministic seeds where possible.
+
+---
+
+10. PHASE 6 — PROFESSIONAL ANIMATION PRINCIPLES
+
+Every movement must have a visual purpose.
+
+Apply relevant principles of animation:
+
+- Anticipation.
+- Follow-through.
+- Overlapping action.
+- Slow-in and slow-out.
+- Arcs.
+- Timing.
+- Staging.
+- Secondary action.
+- Exaggeration when appropriate.
+- Visual appeal.
+- Squash and stretch for suitable stylized elements.
+
+Avoid mechanical linear movement unless deliberately justified.
+
+Use:
+
+- Bezier interpolation.
+- Cubic easing.
+- Exponential easing.
+- Smooth acceleration.
+- Staggered animation.
+- Controlled overshoot.
+- Spring-based animation.
+- Motion paths.
+- Constraint-driven animation.
+
+Build reusable animation utilities for:
+
+- Object reveals.
+- Scale transitions.
+- Animated count-up numbers.
+- Object morphing.
+- Sequential text reveals.
+- Camera focus changes.
+- Data-driven transformations.
+- Coordinated group motion.
+
+The audience should never feel that objects are moving randomly.
+
+Motion must communicate information, establish hierarchy or guide attention.
+
+---
+
+11. PHASE 7 — CINEMATIC CAMERA SYSTEM
+
+Treat the virtual camera as a professional cinematographer would.
+
+Use appropriate combinations of:
+
+- Dolly-in and dolly-out.
+- Orbit.
+- Tracking shots.
+- Crane movements.
+- Overhead shots.
+- Low-angle shots.
+- Macro close-ups.
+- Wide establishing shots.
+- Perspective changes.
+- Rack focus.
+- Controlled camera rotation.
+- Parallax.
+- Camera-relative transitions.
+
+Use splines, camera rigs, constraints and target objects to create stable movements.
+
+Control:
+
+- Focal length.
+- Camera distance.
+- Depth of field.
+- Focus target.
+- Composition.
+- Perspective distortion.
+- Motion blur.
+- Subject framing.
+
+Use motion blur and depth of field carefully so that important data remains readable.
+
+Avoid excessive camera spinning, constant zooming, random handheld movement or visually disorienting transitions.
+
+Camera movement should reveal information rather than distract from it.
+
+---
+
+12. PHASE 8 — DATA VISUALIZATION ENGINE
+
+Do not limit the production to ordinary graphs.
+
+Select the most meaningful representation for each data type.
+
+Available visualization techniques may include:
+
+- Animated 3D bar charts.
+- Object-based proportional comparisons.
+- Dynamic rankings.
+- Animated timelines.
+- Three-dimensional maps.
+- Globe animations.
+- Geographical connections.
+- Population density visualization.
+- Heatmaps.
+- Network graphs.
+- Flow diagrams.
+- Particle-based representations.
+- Scientific models.
+- Architectural comparisons.
+- Exploded technical views.
+- Physical size comparisons.
+
+Where 3D perspective could distort the interpretation of values, use accurate 2D labels, orthographic cameras or conventional charts.
+
+Data must remain the central subject.
+
+Do not sacrifice accuracy for visual spectacle.
+
+Animate important changes through meaningful movement.
+
+Synchronize numerical counters with object movement and chart progression.
+
+Maintain readable units, legends, labels and source information.
+
+---
+
+13. PHASE 9 — PREMIUM TYPOGRAPHY AND MOTION GRAPHICS
+
+Typography must be treated as a major design element.
+
+Use professionally licensed fonts appropriate to the topic.
+
+Create a hierarchy for:
+
+- Main titles.
+- Headlines.
+- Large statistical values.
+- Supporting information.
+- Labels.
+- Units.
+- Captions.
+- Sources.
+
+Use Remotion, Blender text objects or other appropriate systems for:
+
+- Kinetic typography.
+- Masked reveals.
+- Character staggering.
+- Word-by-word animation.
+- Animated numerical counters.
+- Tracking transitions.
+- Text morphing.
+- Highlighted keywords.
+- Lower-thirds.
+- Data annotations.
+- Screen-space text.
+
+Apply consistent kerning, alignment, spacing, contrast and margins.
+
+Optimize typography for mobile screens.
+
+Keep important text within platform-safe areas and away from interface overlays.
+
+Avoid tiny labels, excessive text and distracting animations.
+
+---
+
+14. PHASE 10 — ADVANCED SCENE TRANSITIONS
+
+Transitions should connect the narrative rather than simply decorate cuts.
+
+Use appropriate techniques including:
+
+- Match cuts.
+- Shape morphing.
+- Object-driven transitions.
+- Masked transitions.
+- Camera fly-throughs.
+- Foreground occlusion.
+- Perspective matching.
+- Scale transformations.
+- Continuous camera movement.
+- Graphic-to-3D transitions.
+- Map-to-environment transitions.
+- Timeline transformations.
+- Carefully controlled motion-blur transitions.
+
+Whenever possible, use a visual element from the current scene to introduce the next scene.
+
+Do not rely exclusively on fade-in and fade-out.
+
+Avoid template-style transitions that feel unrelated to the content.
+
+Make the video feel like one continuous production rather than disconnected clips.
+
+---
+
+15. PHASE 11 — SOUND DESIGN AND AUDIO SYNCHRONIZATION
+
+Treat audio as part of the animation.
+
+If narration is provided, analyze its timing and synchronize the visual sequence accordingly.
+
+When voice-over is requested:
+
+- Write concise and natural narration.
+- Use the selected language.
+- Avoid robotic phrasing.
+- Generate voice-over through an available and authorized TTS system.
+- Preserve natural pauses.
+- Synchronize important visual reveals with spoken information.
+
+Use appropriate sound effects such as:
+
+- Subtle whooshes.
+- Soft impacts.
+- Mechanical movement.
+- Environmental ambience.
+- Cinematic risers.
+- Object interaction sounds.
+- Transition accents.
+
+Select properly licensed background music matching the subject.
+
+Build an audio hierarchy:
+
+1. Narration.
+2. Important sound effects.
+3. Background music.
+4. Environmental ambience.
+
+Apply fades, audio ducking, loudness normalization and peak protection.
+
+Avoid clipping and excessive sound effects.
+
+Do not assume access to CapCut APIs or other proprietary services without verifying availability.
+
+Export separate audio tracks when useful for further editing.
+
+---
+
+16. PHASE 12 — RENDERING AND POST-PRODUCTION
+
+Choose Blender Cycles or EEVEE based on the visual requirements and available hardware.
+
+Use Cycles where realistic lighting and reflections materially improve the scene.
+
+Use EEVEE where it provides adequate quality with significantly faster rendering.
+
+Implement:
+
+- Render caching.
+- GPU rendering where supported.
+- Adaptive sampling where available.
+- Appropriate denoising.
+- Optimized texture sizes.
+- Instanced geometry.
+- Efficient scene complexity.
+- Per-scene rendering.
+- Resume-capable rendering.
+
+Render intermediate scenes as image sequences or high-quality intermediate video files.
+
+Do not render the entire production from scratch every time one scene changes.
+
+Apply appropriate post-production:
+
+- Color correction.
+- Color grading.
+- Exposure balancing.
+- Controlled bloom.
+- Depth-based compositing.
+- Ambient effects.
+- Subtle film grain where appropriate.
+- Final contrast refinement.
+- Audio synchronization.
+- High-quality video encoding.
+
+Avoid heavy filters that obscure the data.
+
+Use consistent color management between Blender renders and the final composition.
+
+---
+
+17. PHASE 13 — ITERATIVE VISUAL QUALITY CONTROL
+
+This phase is mandatory.
+
+Do not assume successful execution means the video looks good.
+
+First generate:
+
+- Storyboard previews.
+- Low-resolution animation previews.
+- Representative still frames.
+- Contact sheets.
+- Short rendered motion tests.
+
+Inspect the actual generated images and video frames using available visual-analysis capabilities.
+
+Evaluate:
+
+- Composition.
+- Lighting.
+- Materials.
+- Data accuracy.
+- Text readability.
+- Motion smoothness.
+- Object clipping.
+- Geometry intersections.
+- Camera framing.
+- Visual hierarchy.
+- Transition continuity.
+- Scene pacing.
+- Render artifacts.
+- Audio synchronization.
+- Mobile-screen readability.
+
+Inspect actual motion previews in addition to still frames wherever the environment supports video playback or frame-sequence analysis.
+
+Identify weak scenes and improve them.
+
+Perform at least two meaningful refinement passes when feasible.
+
+Do not claim to have visually inspected footage if the environment does not provide that capability.
+
+Do not finish after creating scripts alone.
+
+---
+
+18. QUALITY SCORING RUBRIC
+
+Evaluate the finished production using the following internal rubric:
+
+Category| Maximum score
+Cinematic visual quality| 15
+3D modeling and materials| 15
+Animation smoothness| 15
+Camera and composition| 10
+Data accuracy| 10
+Storytelling and retention| 10
+Typography and readability| 10
+Transitions| 5
+Sound design| 5
+Technical rendering quality| 5
+Total| 100
+
+Target a score of at least 90/100 as a subjective production goal.
+
+Provide evidence for each score using visual inspection, automated checks or documented observations.
+
+Do not inflate scores or treat a self-assessment as proof of professional quality.
+
+If important categories are weak, improve them before final export.
+
+---
+
+19. PROJECT FOLDER STRUCTURE
+
+Maintain a clean, reusable project structure:
+
+video-production/
+├── AGENTS.md
+├── README.md
+├── config/
+│   ├── project.json
+│   ├── render.json
+│   └── design-tokens.json
+├── input/
+│   ├── data/
+│   ├── references/
+│   └── scripts/
+├── assets/
+│   ├── models/
+│   ├── textures/
+│   ├── materials/
+│   ├── fonts/
+│   ├── music/
+│   └── sound-effects/
+├── data/
+│   ├── processed/
+│   └── analysis/
+├── docs/
+│   ├── PRODUCTION_PLAN.md
+│   ├── REFERENCE_ANALYSIS.md
+│   ├── DATA_STORY.md
+│   └── ART_DIRECTION.md
+├── storyboard/
+├── blender/
+│   ├── scenes/
+│   ├── geometry/
+│   ├── materials/
+│   ├── lighting/
+│   ├── cameras/
+│   └── animation/
+├── motion-graphics/
+├── audio/
+├── pipeline/
+├── skills/
+├── cache/
+├── previews/
+├── renders/
+├── tests/
+└── output/
+    ├── final.mp4
+    ├── preview.mp4
+    ├── thumbnail.png
+    ├── captions.srt
+    └── quality-report.md
+
+Adapt this structure to the existing repository.
+
+Do not destructively reorganize an established project without a clear reason.
+
+---
+
+20. REUSABLE AI VIDEO PRODUCTION SKILL
+
+After successfully completing the production, convert the effective workflow into a reusable project skill using the actual skill conventions supported by the environment.
+
+Suggested skill name:
+
+"cinematic-data-visualization"
+
+The skill should document:
+
+- Required tools.
+- Input formats.
+- Data preparation.
+- Reference analysis.
+- Creative direction.
+- Storyboard generation.
+- Blender scene construction.
+- Animation utilities.
+- Motion graphics.
+- Audio processing.
+- Rendering.
+- Validation.
+- Error recovery.
+- Optimization.
+- Final export.
+
+Create reusable templates and scripts rather than putting the entire implementation into a single massive instruction file.
+
+Record which techniques worked, which failed and why.
+
+The next time I provide a new dataset or video idea, the skill should allow the project to generate a completely new video with the same production standards.
+
+Maintain originality across videos.
+
+---
+
+21. PERFORMANCE AND RESOURCE OPTIMIZATION
+
+Be mindful of available hardware and token usage.
+
+- Use low-resolution previews during development.
+- Cache expensive calculations.
+- Reuse stable materials and geometry.
+- Render only modified scenes.
+- Prefer efficient instancing.
+- Avoid unnecessarily dense meshes.
+- Use appropriate sample counts.
+- Select rendering settings based on actual hardware.
+- Preserve successful intermediate outputs.
+- Avoid unnecessary dependencies.
+- Keep the implementation modular.
+
+Do not reduce the final output to low-quality slides simply to save resources.
+
+If a particular effect is too expensive, replace it with an efficient technique that preserves its visual purpose.
+
+---
+
+22. FINAL DELIVERABLES
+
+Deliver:
+
+1. Fully rendered cinematic MP4 video.
+2. Lightweight preview video.
+3. Editable Blender scene files.
+4. Animation source code.
+5. Processed data.
+6. Storyboard and scene timeline.
+7. Audio and narration tracks, where applicable.
+8. Subtitle file, where applicable.
+9. High-quality thumbnail.
+10. Reusable production skill.
+11. Project documentation.
+12. Quality assurance report.
+13. Clear commands for reproducing the video.
+
+For social media output, prefer compatible H.264 MP4 encoding with AAC audio unless another format is explicitly required.
+
+Provide a high-quality master file when resources permit.
+
+Verify the exported video using FFprobe or equivalent tooling.
+
+Check duration, resolution, frame rate, audio presence, file integrity and expected number of scenes.
+
+---
+
+23. STRICT ANTI-PATTERNS
+
+Never produce:
+
+- Basic slideshow-style videos.
+- Generic animated PowerPoint visuals.
+- Unnecessary neon gradients.
+- Repetitive cube-only animations.
+- Static charts with simple zoom effects.
+- Random camera movements.
+- Excessively fast or unreadable text.
+- Unrelated stock footage.
+- Excessive particle effects.
+- Abrupt, poorly timed transitions.
+- Inconsistent lighting.
+- Unverified statistics.
+- Fake progress reports.
+- Placeholder assets in the final production.
+- Broken rendering scripts.
+- Unlicensed assets presented as safe to use.
+- Identical visual designs for unrelated datasets.
+
+Every element must serve the story or improve the visual experience.
+
+---
+
+24. EXECUTION INSTRUCTIONS
+
+Begin by inspecting the available project, installed skills, reference material, dataset and system capabilities.
+
+Create the production plan and then proceed through the necessary phases.
+
+Do not stop after planning.
+
+Do not merely explain how I could implement the video.
+
+Actually implement, test, render, inspect and refine the production using the tools available in the environment.
+
+Make reasonable creative decisions autonomously.
+
+If a dependency or technique fails, investigate the problem and use an appropriate alternative.
+
+If full rendering is blocked by hardware, missing software or unavailable assets, preserve all completed work, generate the best feasible preview, document the blocker and provide exact commands for completing the final render.
+
+Never claim that the final video exists unless it has actually been generated and validated.
+
+The objective is to transform my data into an original, visually stunning, professional-grade cinematic animation.
+
+START PRODUCTION NOW.
